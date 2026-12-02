@@ -69,6 +69,12 @@ window.BRAND = {
     },
   ],
 
+  /* --- 接案服務。跟產品分開，不算進 {count} -------------------- */
+  services: [
+    { id: "gongwu", sig: ["1101", "0010"], url: "https://engineering-helper-tw.netlify.app/" },
+    { id: "yingyun", sig: ["0011", "1100"], url: "https://ops-helper-tw.netlify.app/" },
+  ],
+
   /* --- 數字。product 欄位讓標籤跟著產品改名走 ------------------ */
   stats: [
     { id: "deals",    value: "427",   product: "shouxingri", source: "後台", verified: true, live: "offers" },
@@ -80,6 +86,8 @@ window.BRAND = {
   links: [
     { id: "me",        url: "https://afortunadofu-bot.github.io/celine.fu/" },
     { id: "portfolio", url: "https://afortunadofu-bot.github.io/celine.fu/work/" },
+    { id: "gongwu",    url: "https://engineering-helper-tw.netlify.app/" },
+    { id: "yingyun",   url: "https://ops-helper-tw.netlify.app/" },
   ],
 
   /* --- 成本。amount 為 null 代表還沒填，draft:false 時不輸出 --- */
@@ -97,13 +105,14 @@ window.BRAND = {
     about:    { type: "prose"    },
     why:      { type: "prose"    },
     products: { type: "products" },
+    services: { type: "services" },
     privacy:  { type: "prose"    },
     numbers:  { type: "stats"    },
     progress: { type: "prose"    },
     costs:    { type: "costs"    },
     sponsor:  { type: "cta"      },
   },
-  order: ["about", "why", "products", "privacy", "numbers", "progress", "costs", "sponsor"],
+  order: ["about", "why", "products", "services", "privacy", "numbers", "progress", "costs", "sponsor"],
 
 
   /* ==========================================================
@@ -116,7 +125,7 @@ window.BRAND = {
     tagTracking: "0.34em",
     statement: "把沒人在記的生活，變成你看得懂的數據。",
     copyright: "© 2026 小數據所 · Celine Fu",
-    siteLinks: { me: "關於做的人", portfolio: "分析作品集" },
+    siteLinks: { me: "關於做的人", portfolio: "分析作品集", gongwu: "工務幫手", yingyun: "營運幫手" },
 
     products: {
       shouxingri: {
@@ -138,6 +147,19 @@ window.BRAND = {
         name: "RelateStats",
         one: "看看你的時間都去了哪裡，給了哪些人。",
         facts: ["量化：時間與注意力", "2026 年 10 月上架 Google Play"],
+      },
+    },
+
+    services: {
+      gongwu: {
+        name: "工務幫手",
+        one: "幫工地把送審、估驗計價、收款和成本報表整理好，可以先線上試用。",
+        facts: ["對象：營造、機電分包", "2026 年 12 月上線"],
+      },
+      yingyun: {
+        name: "營運幫手",
+        one: "幫一人公司和小團隊顧好報價、收款、資金預測和庫存。",
+        facts: ["對象：一人公司、小團隊", "2026 年 12 月上線"],
       },
     },
 
@@ -179,6 +201,11 @@ window.BRAND = {
       products: {
         label: "Products",
         intro: "目前有 {count} 個，各自在算一件不一樣的事。",
+      },
+      services: {
+        label: "Services",
+        heading: "也接工作",
+        intro: "上面的工具是給自己用的。下面這兩個是接案服務：同一套把數字算清楚的做法，拿來幫公司和工地處理每個月都在重複的報表。",
       },
       privacy: {
         label: "Privacy",
@@ -228,7 +255,7 @@ window.BRAND = {
     tagTracking: "0.2em",             // 拉丁字母用 0.2em，0.34em 會散掉
     statement: "Little tools that keep count of the parts of life nobody else does.",
     copyright: "© 2026 Small Data Co. · 小數據所 · Celine Fu",
-    siteLinks: { me: "About the maker", portfolio: "Analysis portfolio" },
+    siteLinks: { me: "About the maker", portfolio: "Analysis portfolio", gongwu: "Engineering Helper", yingyun: "Ops Helper" },
 
     products: {
       shouxingri: {
@@ -250,6 +277,19 @@ window.BRAND = {
         name: "RelateStats",
         one: "Shows you where your hours have been going, and who they went to.",
         facts: ["Counts: time and attention", "On Google Play since October 2026"],
+      },
+    },
+
+    services: {
+      gongwu: {
+        name: "Engineering Helper",
+        one: "Submittals, progress billing, collections and cost reports for construction sites, with a demo you can try first.",
+        facts: ["For: contractors and MEP subs", "Live since December 2026"],
+      },
+      yingyun: {
+        name: "Ops Helper",
+        one: "Quotes, collections, cash forecasts and stock for one-person companies and small teams.",
+        facts: ["For: solo founders, small teams", "Live since December 2026"],
       },
     },
 
@@ -291,6 +331,11 @@ window.BRAND = {
       products: {
         label: "Products",
         intro: "There are {count} so far, each counting something different.",
+      },
+      services: {
+        label: "Services",
+        heading: "Also taking work",
+        intro: "The tools above are for you. These two are paid services: the same habit of getting the numbers straight, applied to the reports companies and building sites redo every month.",
       },
       privacy: {
         label: "Privacy",

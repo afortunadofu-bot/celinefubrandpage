@@ -210,7 +210,40 @@
     return s;
   }
 
+  // 接案服務：跟產品卡同樣的版面，但不算進 {count}
+  function renderServices(key, c) {
+    var rows = B.services || [];
+    if (!rows.length || !L.services) return null;
+    var s = el("section");
+    if (c.label) s.appendChild(label(c.label));
+    if (c.heading) s.appendChild(el("h2", "xsj-h", tpl(c.heading)));
+    if (c.intro) s.appendChild(el("p", null, tpl(c.intro)));
+    var grid = el("div", "xsj-products");
+    rows.forEach(function (p) {
+      var t = L.services[p.id];
+      if (!t) return;
+      var card = el("article", "xsj-card");
+      card.appendChild(dots(p.sig, "xsj-sig"));
+      var body = el("div");
+      var h = el("h3");
+      var a = el("a", null, t.name);
+      a.href = p.url;
+      a.rel = "noopener";
+      h.appendChild(a);
+      body.appendChild(h);
+      body.appendChild(el("p", "xsj-one", tpl(t.one)));
+      var facts = el("div", "xsj-facts");
+      (t.facts || []).forEach(function (f) { facts.appendChild(el("span", null, tpl(f))); });
+      body.appendChild(facts);
+      card.appendChild(body);
+      grid.appendChild(card);
+    });
+    s.appendChild(grid);
+    return s;
+  }
+
   var RENDERERS = {
+    services: renderServices,
     prose: renderProse,
     products: renderProducts,
     stats: renderStats,
