@@ -201,3 +201,7 @@
 }
 .xsj-card h3 a:hover,
 .xsj-card h3 a:focus-visible{border-bottom-color:var(--xsj-amber)}
+
+/* 作品列表下的咖啡連結 */
+.xsj-coffee a{color:var(--xsj-amber);text-decoration:none;font-weight:600;border-bottom:1px solid currentColor;padding-bottom:1px}
+.xsj-coffee a:hover{opacity:.8}

@@ -201,6 +201,7 @@ window.BRAND = {
       products: {
         label: "Products",
         intro: "目前有 {count} 個，各自在算一件不一樣的事。",
+        coffee: "☕ 覺得有用？請我喝杯咖啡 →",
       },
       services: {
         label: "Services",
@@ -331,6 +332,7 @@ window.BRAND = {
       products: {
         label: "Products",
         intro: "There are {count} so far, each counting something different.",
+        coffee: "☕ Found one useful? Buy me a coffee →",
       },
       services: {
         label: "Services",

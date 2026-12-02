@@ -126,6 +126,18 @@
     });
 
     s.appendChild(grid);
+
+    // 作品列表下面直接放咖啡連結，不用滑到最底
+    if (c.coffee && B.sponsor && B.sponsor.url) {
+      var cp = el("p", "xsj-coffee");
+      cp.style.marginTop = "18px";
+      var ca = el("a", null, c.coffee);
+      ca.href = B.sponsor.url;
+      ca.rel = "noopener";
+      ca.target = "_blank";
+      cp.appendChild(ca);
+      s.appendChild(cp);
+    }
     return s;
   }
 
