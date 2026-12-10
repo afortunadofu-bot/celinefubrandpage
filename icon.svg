@@ -1,12 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="小數據所">
-  <!-- 小數據所：沿用品牌的點陣記號（4×2 的點），金色那兩顆是亮著的。
-       16px 下剩下一組點的節奏，跟個人網頁（F）與作品集（長條）分得開。 -->
-  <rect width="64" height="64" rx="12" fill="#15140f"/>
-  <g fill="#f0ede5">
-    <circle cx="20" cy="24" r="4"/><circle cx="32" cy="24" r="4"/>
-    <circle cx="32" cy="40" r="4"/><circle cx="44" cy="40" r="4"/>
-  </g>
-  <g fill="#c9a24d">
-    <circle cx="44" cy="24" r="4"/><circle cx="20" cy="40" r="4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="小數據所">
+  <title>小數據所</title>
+  <rect width="512" height="512" fill="#12161A"/>
+  <g fill="#ECEFF1">
+    <!-- row 1 -->
+    <circle cx="109" cy="109" r="29" fill-opacity=".22"/>
+    <circle cx="207" cy="109" r="29"/>
+    <circle cx="305" cy="109" r="29" fill-opacity=".22"/>
+    <circle cx="403" cy="109" r="29" fill="#F2A73B"/>
+    <!-- row 2 -->
+    <circle cx="109" cy="207" r="29"/>
+    <circle cx="207" cy="207" r="29" fill="#F2A73B"/>
+    <circle cx="305" cy="207" r="29" fill-opacity=".22"/>
+    <circle cx="403" cy="207" r="29" fill-opacity=".22"/>
+    <!-- row 3 -->
+    <circle cx="109" cy="305" r="29" fill-opacity=".22"/>
+    <circle cx="207" cy="305" r="29" fill-opacity=".22"/>
+    <circle cx="305" cy="305" r="29" fill="#F2A73B"/>
+    <circle cx="403" cy="305" r="29"/>
+    <!-- row 4 -->
+    <circle cx="109" cy="403" r="29" fill="#F2A73B"/>
+    <circle cx="207" cy="403" r="29" fill-opacity=".22"/>
+    <circle cx="305" cy="403" r="29"/>
+    <circle cx="403" cy="403" r="29" fill-opacity=".22"/>
   </g>
 </svg>

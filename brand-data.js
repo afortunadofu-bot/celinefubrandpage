@@ -247,15 +247,15 @@ window.BRAND = {
 
 
   /* ==========================================================
-     English — 重寫，非翻譯。品牌名為設計過的 Small Data Co.
+     English — 重寫，非翻譯。品牌名照 BRAND.md：Small Data Office，tagline「Days count.」
      ========================================================== */
   en: {
     lang: "en",
-    name: "Small Data Co.",
-    tagline: "Your life, counted",
+    name: "Small Data Office",
+    tagline: "Days count.",
     tagTracking: "0.2em",             // 拉丁字母用 0.2em，0.34em 會散掉
     statement: "Little tools that keep count of the parts of life nobody else does.",
-    copyright: "© 2026 Small Data Co. · 小數據所 · Celine Fu",
+    copyright: "© 2026 Small Data Office · 小數據所 · Celine Fu",
     siteLinks: { me: "About the maker", portfolio: "Analysis portfolio", gongwu: "Engineering Helper", yingyun: "Ops Helper" },
 
     products: {
