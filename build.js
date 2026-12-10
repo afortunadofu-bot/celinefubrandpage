@@ -118,6 +118,11 @@ function page({ brand, footer, L }) {
 <meta property="og:title" content="${esc(L.name)}">
 <meta property="og:description" content="${esc(L.statement)}">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="小數據所 Small Data Co.">
+<meta property="og:image" content="https://afortunadofu-bot.github.io/celinefubrandpage/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="brand.css">
 <style>html,body{margin:0;padding:0;background:#12161A}</style>
 </head>
