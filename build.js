@@ -114,9 +114,9 @@ function page({ brand, footer, L }) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(L.name)}</title>
-<meta name="description" content="${esc(L.statement)}">
+<meta name="description" content="${esc(L.seo || L.statement)}">
 <meta property="og:title" content="${esc(L.name)}">
-<meta property="og:description" content="${esc(L.statement)}">
+<meta property="og:description" content="${esc(L.seo || L.statement)}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="小數據所 Small Data Office">
 <meta property="og:image" content="https://afortunadofu-bot.github.io/celinefubrandpage/og.png">

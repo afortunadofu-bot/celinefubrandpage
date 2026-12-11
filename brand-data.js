@@ -124,6 +124,7 @@ window.BRAND = {
     tagline: "日子有數",
     tagTracking: "0.34em",
     statement: "把沒人在記的生活，變成你看得懂的數據。",
+    seo: "把沒人在記的生活，變成你看得懂的數據。小數據所是 Celine Fu 的一人工作室，做幫生活記數的小工具：壽星日整理生日優惠、好康地圖找附近折扣、Bandary 提醒演唱會售票、RelateStats 在手機上統計社交互動，全部自己規劃、開發、上線。",
     copyright: "© 2026 小數據所 · Celine Fu",
     siteLinks: { me: "關於做的人", portfolio: "分析作品集", gongwu: "工務幫手", yingyun: "營運幫手" },
 
